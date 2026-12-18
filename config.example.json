@@ -1,0 +1,11 @@
+{
+  "udid": "0123456789ab",
+  "ble_address": "01:23:45:67:89:AD",
+  "uat": "00000000-0000-0000-0000-000000000000",
+  "aws": {
+    "access_key": "AKIAXXXXXXXXXXXXXXXX",
+    "secret_key": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "broker_endpoint": "xxxxxxxxxxxx-ats.iot.ap-south-1.amazonaws.com",
+    "region": "ap-south-1"
+  }
+}

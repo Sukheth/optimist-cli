@@ -1,0 +1,2 @@
+bleak>=0.22
+awsiotsdk>=1.21
