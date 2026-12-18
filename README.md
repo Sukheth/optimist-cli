@@ -1,6 +1,6 @@
 # optimist-cli
 
-Unofficial command-line controller for **Optimist** (Octolife Climate Solutions) split ACs
+Unofficial command-line controller for **Optimist** split ACs
 in India, tested on the model whose BLE name is `OLAC_<wifi mac>`. No vendor app, no
 vendor cloud dependency required when you are at home (BLE), plus a cloud path (AWS IoT
 shadow update) that works from anywhere.
